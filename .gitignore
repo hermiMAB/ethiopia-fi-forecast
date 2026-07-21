@@ -128,4 +128,4 @@ dmypy.json
 *.swp
 *.swo
 *~
-data
+data/raw
